@@ -1,0 +1,607 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE standards-document PUBLIC "-//IEEE//DTD IEEE Standards JATS-based DTD v1.7//EN" "standards.dtd">
+<standards-document article-status="active" content-type="standard" dtd-version="1.7" revision="yes" std-status="active" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mml="http://www.w3.org/1998/Math/MathML">
+<front>
+<std-meta>
+<std-id std-id-type="doi"></std-id>
+<std-designation content-type="full">IEEE Std 2830-2021</std-designation>
+<std-designation content-type="std-num">2830-2021</std-designation>
+<std-designation content-type="std-num-tm">2830&#x2122;-2021</std-designation>
+<std-designation content-type="norm"></std-designation>
+<std-designation content-type="full-tm">IEEE Std 2830&#x2122;-2021</std-designation>
+<xplore-article-id></xplore-article-id>
+<xplore-issue></xplore-issue>
+<xplore-pub-id></xplore-pub-id>
+<product-num publication-format="online">STD24807</product-num>
+<product-num publication-format="print">STDPD24807</product-num>
+<ics>
+<ics-code></ics-code>
+<ics-desc></ics-desc>
+</ics>
+<std-title-group>
+<std-main-title>IEEE Standard for Technical Framework and Requirements of Trusted Execution Environment based Shared Machine Learning</std-main-title>
+<std-full-title>IEEE Standard for Technical Framework and Requirements of Trusted Execution Environment based Shared Machine Learning</std-full-title>
+</std-title-group>
+<contrib-group content-type="Working Group">
+<contrib id="contrib1" contrib-type="chair"><name-alternatives><string-name><given-names>Jin</given-names><surname>Peng</surname></string-name></name-alternatives><role>Chair</role></contrib>
+<contrib id="contrib2" contrib-type="vice-chair"><name-alternatives><string-name><given-names>Cheng</given-names><surname>Hong</surname></string-name></name-alternatives><role>Vice Chair</role></contrib>
+<contrib id="contrib3" contrib-type="member"><collab-alternatives><collab>Alibaba China Co. Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib4" contrib-type="member"><collab-alternatives><collab>Alipay (China) Technology Co., Ltd</collab></collab-alternatives></contrib>
+<contrib id="contrib5" contrib-type="member"><collab-alternatives><collab>Arpacorp Limited</collab></collab-alternatives></contrib>
+<contrib id="contrib6" contrib-type="member"><collab-alternatives><collab>Beijng Baidu Netcom Science Technology Co., Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib7" contrib-type="member"><collab-alternatives><collab>Beijing University</collab></collab-alternatives></contrib>
+<contrib id="contrib8" contrib-type="member"><collab-alternatives><collab>China Electronics Standardization Institute</collab></collab-alternatives></contrib>
+<contrib id="contrib9" contrib-type="member"><collab-alternatives><collab>Cloudwalk Technology</collab></collab-alternatives></contrib>
+<contrib id="contrib10" contrib-type="member"><collab-alternatives><collab>Huakong TsingJiao Information Science (Beijing) Limited</collab></collab-alternatives></contrib>
+<contrib id="contrib11" contrib-type="member"><collab-alternatives><collab>InsightOne Tech Co., Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib12" contrib-type="member"><collab-alternatives><collab>Lenovo Group Limited</collab></collab-alternatives></contrib>
+<contrib id="contrib13" contrib-type="member"><collab-alternatives><collab>Megvii Technology Limited</collab></collab-alternatives></contrib>
+<contrib id="contrib14" contrib-type="member"><collab-alternatives><collab>Shandong Computer Science Center</collab></collab-alternatives></contrib>
+<contrib id="contrib15" contrib-type="member"><collab-alternatives><collab>Shanghai Fudata Technology Co.,Ltd</collab></collab-alternatives></contrib>
+<contrib id="contrib16" contrib-type="member"><collab-alternatives><collab>WeBank Co., Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib17" contrib-type="member"><collab-alternatives><collab>Xiaomi Communications Co., Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib18" contrib-type="member"><collab-alternatives><collab>Zhejiang Lab</collab></collab-alternatives></contrib>
+<contrib id="contrib19" contrib-type="member"><collab-alternatives><collab>Zhejiang University</collab></collab-alternatives></contrib></contrib-group>
+<contrib-group content-type="Working Group">
+<contrib id="contrib20" contrib-type="member"><name-alternatives><string-name><given-names>Xiaoyuan</given-names><surname>Bai</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib21" contrib-type="member"><name-alternatives><string-name><given-names>Yang</given-names><surname>Bian</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib22" contrib-type="member"><name-alternatives><string-name><given-names>Wenting</given-names><surname>Chang</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib23" contrib-type="member"><name-alternatives><string-name><given-names>Chaochao</given-names><surname>Chen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib24" contrib-type="member"><name-alternatives><string-name><given-names>Kun</given-names><surname>Chen</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib25" contrib-type="member"><name-alternatives><string-name><given-names>Pu</given-names><surname>Duan</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib26" contrib-type="member"><name-alternatives><string-name><given-names>Shiming</given-names><surname>Ge</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib27" contrib-type="member"><name-alternatives><string-name><given-names>Hao</given-names><surname>He</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib28" contrib-type="member"><name-alternatives><string-name><given-names>Jue</given-names><surname>Hong</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib29" contrib-type="member"><name-alternatives><string-name><given-names>Xiongwei</given-names><surname>Jia</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib30" contrib-type="member"><name-alternatives><string-name><given-names>Xiaolin</given-names><surname>Jiang</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib31" contrib-type="member"><name-alternatives><string-name><given-names>Bo</given-names><surname>Li</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib32" contrib-type="member"><name-alternatives><string-name><given-names>Kepeng</given-names><surname>Li</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib33" contrib-type="member"><name-alternatives><string-name><given-names>Zhenting</given-names><surname>Li</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib34" contrib-type="member"><name-alternatives><string-name><given-names>Hongwei</given-names><surname>Luo</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib35" contrib-type="member"><name-alternatives><string-name><given-names>Chao</given-names><surname>Pei</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib36" contrib-type="member"><name-alternatives><string-name><given-names>Xinyang</given-names><surname>Piao</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib37" contrib-type="member"><name-alternatives><string-name><given-names>Jiankui</given-names><surname>Wang</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib38" contrib-type="member"><name-alternatives><string-name><given-names>Li</given-names><surname>Wang</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib39" contrib-type="member"><name-alternatives><string-name><given-names>Wanwan</given-names><surname>Wang</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib40" contrib-type="member"><name-alternatives><string-name><given-names>Maotong</given-names><surname>Xu</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib41" contrib-type="member"><name-alternatives><string-name><given-names>Ming</given-names><surname>Yao</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib42" contrib-type="member"><name-alternatives><string-name><given-names>Pengchen</given-names><surname>Yuan</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib43" contrib-type="member"><name-alternatives><string-name><given-names>Benyu</given-names><surname>Zhang</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib44" contrib-type="member"><name-alternatives><string-name><given-names>Xiaomeng</given-names><surname>Zhang</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib45" contrib-type="member"><name-alternatives><string-name><given-names>Jiwen</given-names><surname>Zhou</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib46" contrib-type="member"><name-alternatives><string-name><given-names>Jun</given-names><surname>Zhou</surname></string-name></name-alternatives></contrib></contrib-group>
+<contrib-group content-type="">
+<contrib id="contrib47" contrib-type="member"><collab-alternatives><collab>0xSenses Corporation</collab></collab-alternatives></contrib>
+<contrib id="contrib48" contrib-type="member"><collab-alternatives><collab>AAC Technologies</collab></collab-alternatives></contrib>
+<contrib id="contrib49" contrib-type="member"><collab-alternatives><collab>Alibaba China Co. Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib50" contrib-type="member"><collab-alternatives><collab>Alipay(China) Technology Co., Ltd</collab></collab-alternatives></contrib>
+<contrib id="contrib51" contrib-type="member"><collab-alternatives><collab>Arpacorp Limited</collab></collab-alternatives></contrib>
+<contrib id="contrib52" contrib-type="member"><collab-alternatives><collab>Beijng Baidu Netcom Science Technology Co., Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib53" contrib-type="member"><collab-alternatives><collab>Chaincomp Technologies Co., Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib54" contrib-type="member"><collab-alternatives><collab>China Electronics Standardization Institute</collab></collab-alternatives></contrib>
+<contrib id="contrib55" contrib-type="member"><collab-alternatives><collab>Eduworks Corporation</collab></collab-alternatives></contrib>
+<contrib id="contrib56" contrib-type="member"><collab-alternatives><collab>Ericsson AB</collab></collab-alternatives></contrib>
+<contrib id="contrib57" contrib-type="member"><collab-alternatives><collab>InsightOne Tech Co., Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib58" contrib-type="member"><collab-alternatives><collab>Lenovo Group Limited</collab></collab-alternatives></contrib>
+<contrib id="contrib59" contrib-type="member"><collab-alternatives><collab>Megvii Technology Limited</collab></collab-alternatives></contrib>
+<contrib id="contrib60" contrib-type="member"><collab-alternatives><collab>Shandong Computer Science Center (National Supercomputing Center in Jinan)</collab></collab-alternatives></contrib>
+<contrib id="contrib61" contrib-type="member"><collab-alternatives><collab>Shanghai Fudata Technology Co., Ltd.</collab></collab-alternatives></contrib>
+<contrib id="contrib62" contrib-type="member"><collab-alternatives><collab>Zhejiang Lab</collab></collab-alternatives></contrib>
+<contrib id="contrib63" contrib-type="member"><collab-alternatives><collab>Zhejiang&#x00A0;University</collab></collab-alternatives></contrib></contrib-group>
+<contrib-group content-type="">
+<contrib id="contrib64" contrib-type="chair"><name-alternatives><string-name><given-names>Gary</given-names><surname>Hoffman</surname></string-name></name-alternatives><role>Chair</role></contrib>
+<contrib id="contrib65" contrib-type="vice-chair"><name-alternatives><string-name><given-names>Jon Walter</given-names><surname>Rosdahl</surname></string-name></name-alternatives><role>Vice Chair</role></contrib>
+<contrib id="contrib66" contrib-type="past-chair"><name-alternatives><string-name><given-names>John D.</given-names><surname>Kulick</surname></string-name></name-alternatives><role>Past Chair</role></contrib>
+<contrib id="contrib67" contrib-type="secretary"><name-alternatives><string-name><given-names>Konstantinos</given-names><surname>Karachalios</surname></string-name></name-alternatives><role>Secretary</role></contrib>
+<contrib id="contrib68" contrib-type="member"><name-alternatives><string-name><given-names>Edward A.</given-names><surname>Addy</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib69" contrib-type="member"><name-alternatives><string-name><given-names>Doug</given-names><surname>Edwards</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib70" contrib-type="member"><name-alternatives><string-name><given-names>Ramy Ahmed</given-names><surname>Fathy</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib71" contrib-type="member"><name-alternatives><string-name><given-names>J.Travis</given-names><surname>Griffith</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib72" contrib-type="member"><name-alternatives><string-name><given-names>Thomas</given-names><surname>Koshy</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib73" contrib-type="member" emeritus="yes"><name-alternatives><string-name><given-names>Joseph L.</given-names><surname>Koepfinger</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib74" contrib-type="member"><name-alternatives><string-name><given-names>David J.</given-names><surname>Law</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib75" contrib-type="member"><name-alternatives><string-name><given-names>Howard</given-names><surname>Li</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib76" contrib-type="member"><name-alternatives><string-name><given-names>Daozhuang</given-names><surname>Lin</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib77" contrib-type="member"><name-alternatives><string-name><given-names>Kevin</given-names><surname>Lu</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib78" contrib-type="member"><name-alternatives><string-name><given-names>Daleep C.</given-names><surname>Mohla</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib79" contrib-type="member"><name-alternatives><string-name><given-names>Chenhui</given-names><surname>Niu</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib80" contrib-type="member"><name-alternatives><string-name><given-names>Damir</given-names><surname>Novosel</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib81" contrib-type="member"><name-alternatives><string-name><given-names>Annette</given-names><surname>Reilly</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib82" contrib-type="member"><name-alternatives><string-name><given-names>Dorothy</given-names><surname>Stanley</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib83" contrib-type="member"><name-alternatives><string-name><given-names>Mehmet</given-names><surname>Ulema</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib84" contrib-type="member"><name-alternatives><string-name><given-names>Lei</given-names><surname>Wang</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib85" contrib-type="member"><name-alternatives><string-name><given-names>F.Keith</given-names><surname>Waters</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib86" contrib-type="member"><name-alternatives><string-name><given-names>Karl</given-names><surname>Weber</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib87" contrib-type="member"><name-alternatives><string-name><given-names>Sha</given-names><surname>Wei</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib88" contrib-type="member"><name-alternatives><string-name><given-names>Howard</given-names><surname>Wolfman</surname></string-name></name-alternatives></contrib>
+<contrib id="contrib89" contrib-type="member"><name-alternatives><string-name><given-names>Daidi</given-names><surname>Zhon</surname></string-name></name-alternatives></contrib></contrib-group>
+<isbn publication-format="online" specific-use="ISBN-13">978-1-5044-7724-6</isbn>
+<isbn publication-format="print" specific-use="ISBN-13">978-1-5044-7725-3</isbn>
+<publisher>
+<publisher-name>The Institute of Electrical and Electronics Engineers, Inc.</publisher-name>
+<publisher-loc>3 Park Avenue, New York, NY 10016-5997, USA</publisher-loc>
+</publisher>
+<std-sponsor>Developed by the 
+<committee>Standards Activities Board</committee> of the 
+<society>IEEE Computer Society</society>
+</std-sponsor>
+<pub-date date-type="published" iso-8601-date="2021-10-22"><day>22</day><month>October</month><year>2021</year></pub-date>
+<approval>
+<approval-date date-type="approved" iso-8601-date="2021-06-16"><day>16</day><month>June</month><year>2021</year></approval-date>
+<stds-body>IEEE SA Standards Board</stds-body>
+</approval>
+<supplementary-material>
+<p>IEEE prohibits discrimination, harassment, and bullying.</p>
+<p>For more information, visit <ext-link ext-link-type="uri" xlink:href="https://www.ieee.org/web/aboutus/whatis/policies/p9-26.html">httpss://www.ieee.orgabout/corporate/governance/p9-26.html</ext-link>.</p>
+<p>No part of this publication may be reproduced in any form, in an electronic retrieval system or otherwise, without the prior written permission of the publisher.</p>
+</supplementary-material>
+<permissions>
+<copyright-statement>Copyright &#x00A9; 2021 by The Institute of Electrical and Electronics Engineers, Inc. All rights reserved. Published 22 October 2021. Printed in the United States of America.</copyright-statement>
+<copyright-year>2021</copyright-year>
+<copyright-holder copyright-owner="IEEE">IEEE</copyright-holder>
+<license>
+<license-p>IEEE is a registered trademark in the U.S. Patent &amp; Trademark Office, owned by The Institute of Electrical and Electronics Engineers, Incorporated.</license-p>
+</license>
+</permissions>
+<abstract abstract-type="short" complex-abstract="no">
+<p>The framework and architecture for machine learning in which a model is trained using encrypted data that has been aggregated from multiple sources and is processed by a trusted third party are defined in this standard. Functional components, workflows, security requirements, technical requirements, and protocols are specified in this standard.</p>
+</abstract>
+<kwd-group kwd-group-type="AuthorFree">
+<kwd>data fusion</kwd><kwd>IEEE&#x00A0;2830&#x2122;</kwd><kwd>shared machine learning</kwd><kwd>SML</kwd><kwd>trusted execution environment</kwd><kwd>TEE</kwd></kwd-group>
+<counts>
+<fig-count count="4"/>
+<table-count count="0"/>
+<equation-count count="0"/>
+<ref-count count="0"/>
+</counts>
+</std-meta>
+<notes>
+<sec>
+<title>Important Notices and Disclaimers Concerning IEEE Standards Documents</title>
+<p>IEEE Standards documents are made available for use subject to important notices and legal disclaimers. These notices and disclaimers, or a reference to this page (<uri>https://standards.ieee.org/ipr/disclaimers.html</uri>), appear in all standards and may be found under the heading &#x201C;Important Notices and Disclaimers Concerning IEEE Standards Documents.&#x201D;</p>
+<sec>
+<title>Notice and Disclaimer of Liability Concerning the Use of IEEE Standards Documents</title>
+<p>IEEE Standards documents are developed within the IEEE Societies and the Standards Coordinating Committees of the IEEE Standards Association (IEEE SA) Standards Board. IEEE develops its standards through an accredited consensus development process, which brings together volunteers representing varied viewpoints and interests to achieve the final product. IEEE Standards are documents developed by volunteers with scientific, academic, and industry-based expertise in technical working groups. Volunteers are not necessarily members of IEEE or IEEE SA, and participate without compensation from IEEE. While IEEE administers the process and establishes rules to promote fairness in the consensus development process, IEEE does not independently evaluate, test, or verify the accuracy of any of the information or the soundness of any judgments contained in its standards.</p>
+<p>IEEE makes no warranties or representations concerning its standards, and expressly disclaims all warranties, express or implied, concerning this standard, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. In addition, IEEE does not warrant or represent that the use of the material contained in its standards is free from patent infringement. IEEE standards documents are supplied &#x201C;AS IS&#x201D; and &#x201C;WITH ALL FAULTS.&#x201D;</p>
+<p>Use of an IEEE standard is wholly voluntary. The existence of an IEEE Standard does not imply that there are no other ways to produce, test, measure, purchase, market, or provide other goods and services related to the scope of the IEEE standard. Furthermore, the viewpoint expressed at the time a standard is approved and issued is subject to change brought about through developments in the state of the art and comments received from users of the standard.</p>
+<p>In publishing and making its standards available, IEEE is not suggesting or rendering professional or other services for, or on behalf of, any person or entity, nor is IEEE undertaking to perform any duty owed by any other person or entity to another. Any person utilizing any IEEE Standards document, should rely upon his or her own independent judgment in the exercise of reasonable care in any given circumstances or, as appropriate, seek the advice of a competent professional in determining the appropriateness of a given IEEE standard.</p>
+<p>IN NO EVENT SHALL IEEE BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO: THE NEED TO PROCURE SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE PUBLICATION, USE OF, OR RELIANCE UPON ANY STANDARD, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE AND REGARDLESS OF WHETHER SUCH DAMAGE WAS FORESEEABLE.</p>
+</sec>
+<sec>
+<title>Translations</title>
+<p>The IEEE consensus development process involves the review of documents in English only. In the event that an IEEE standard is translated, only the English version published by IEEE is the approved IEEE standard.</p>
+</sec>
+<sec>
+<title>Official statements</title>
+<p>A statement, written or oral, that is not processed in accordance with the IEEE SA Standards Board Operations Manual shall not be considered or inferred to be the official position of IEEE or any of its committees and shall not be considered to be, nor be relied upon as, a formal position of IEEE. At lectures, symposia, seminars, or educational courses, an individual presenting information on IEEE standards shall make it clear that the presenter&#x2019;s views should be considered the personal views of that individual rather than the formal position of IEEE, IEEE SA, the Standards Committee, or the Working Group.</p>
+</sec>
+<sec>
+<title>Comments on standards</title>
+<p>Comments for revision of IEEE Standards documents are welcome from any interested party, regardless of membership affiliation with IEEE or IEEE SA. However, <bold>IEEE does not provide interpretations, consulting information, or advice pertaining to IEEE Standards documents</bold>.</p>
+<p>Suggestions for changes in documents should be in the form of a proposed change of text, together with appropriate supporting comments. Since IEEE standards represent a consensus of concerned interests, it is important that any responses to comments and questions also receive the concurrence of a balance of interests. For this reason, IEEE and the members of its Societies and Standards Coordinating Committees are not able to provide an instant response to comments, or questions except in those cases where the matter has previously been addressed. For the same reason, IEEE does not respond to interpretation requests. Any person who would like to participate in evaluating comments or in revisions to an IEEE standard is welcome to join the relevant IEEE working group. You can indicate interest in a working group using the Interests tab in the Manage Profile and Interests area of the <ext-link ext-link-type="uri" xlink:href="https://development.standards.ieee.org/myproject-web/public/view.html#landing">IEEE SA myProject system</ext-link>. An IEEE Account is needed to access the application.</p>
+<p>Comments on standards should be submitted using the <ext-link ext-link-type="uri" xlink:href="https://standards.ieee.org/content/ieee-standards/en/about/contact/index.html">Contact Us</ext-link> form.</p>
+</sec>
+<sec>
+<title>Laws and regulations</title>
+<p>Users of IEEE Standards documents should consult all applicable laws and regulations. Compliance with the provisions of any IEEE Standards document does not constitute compliance to any applicable regulatory requirements. Implementers of the standard are responsible for observing or referring to the applicable regulatory requirements. IEEE does not, by the publication of its standards, intend to urge action that is not in compliance with applicable laws, and these documents may not be construed as doing so.</p>
+</sec>
+<sec>
+<title>Data privacy</title>
+<p>Users of IEEE Standards documents should evaluate the standards for considerations of data privacy and data ownership in the context of assessing and using the standards in compliance with applicable laws and regulations.</p>
+</sec>
+<sec>
+<title>Copyrights</title>
+<p>IEEE draft and approved standards are copyrighted by IEEE under US and international copyright laws. They are made available by IEEE and are adopted for a wide variety of both public and private uses. These include both use, by reference, in laws and regulations, and use in private self-regulation, standardization, and the promotion of engineering practices and methods. By making these documents available for use and adoption by public authorities and private users, IEEE does not waive any rights in copyright to the documents.</p>
+</sec>
+<sec>
+<title>Photocopies</title>
+<p>Subject to payment of the appropriate licensing fees, IEEE will grant users a limited, non-exclusive license to photocopy portions of any individual standard for company or organizational internal use or individual, non-commercial use only. To arrange for payment of licensing fees, please contact Copyright Clearance Center, Customer Service, 222 Rosewood Drive, Danvers, MA 01923 USA; +1 978 750 8400; <uri>https://www.copyright.com/</uri>. Permission to photocopy portions of any individual standard for educational classroom use can also be obtained through the Copyright Clearance Center.</p>
+</sec>
+<sec>
+<title>Updating of IEEE Standards documents</title>
+<p>Users of IEEE Standards documents should be aware that these documents may be superseded at any time by the issuance of new editions or may be amended from time to time through the issuance of amendments, corrigenda, or errata. An official IEEE document at any point in time consists of the current edition of the document together with any amendments, corrigenda, or errata then in effect.</p>
+<p>Every IEEE standard is subjected to review at least every 10 years. When a document is more than 10 years old and has not undergone a revision process, it is reasonable to conclude that its contents, although still of some value, do not wholly reflect the present state of the art. Users are cautioned to check to determine that they have the latest edition of any IEEE standard.</p>
+<p>In order to determine whether a given document is the current edition and whether it has been amended through the issuance of amendments, corrigenda, or errata, visit <ext-link ext-link-type="uri" xlink:href="https://ieeexplore.ieee.org/browse/standards/collection/ieee/">IEEE Xplore</ext-link> or <ext-link ext-link-type="uri" xlink:href="https://standards.ieee.org/content/ieee-standards/en/about/contact/index.html">contact IEEE</ext-link>. For more information about the IEEE SA or IEEE&#x2019;s standards development process, visit the IEEE SA Website.</p>
+</sec>
+<sec>
+<title>Errata</title>
+<p>Errata, if any, for all IEEE standards can be accessed on the <ext-link ext-link-type="uri" xlink:href="https://standards.ieee.org/standard/index.html">IEEE SA Website</ext-link>. Search for standard number and year of approval to access the web page of the published standard. Errata links are located under the Additional Resources Details section. Errata are also available in <ext-link ext-link-type="uri" xlink:href="https://ieeexplore.ieee.org/browse/standards/collection/ieee/">IEEE Xplore</ext-link>. Users are encouraged to periodically check for errata.</p>
+</sec>
+<sec>
+<title>Patents</title>
+<p>IEEE Standards are developed in compliance with the <ext-link ext-link-type="uri" xlink:href="https://standards.ieee.org/about/sasb/patcom/materials.html">IEEE SA Patent Policy</ext-link>.</p>
+<p>Attention is called to the possibility that implementation of this standard may require use of subject matter covered by patent rights. By publication of this standard, no position is taken by the IEEE with respect to the existence or validity of any patent rights in connection therewith. If a patent holder or patent applicant has filed a statement of assurance via an Accepted Letter of Assurance, then the statement is listed on the IEEE SA Website at <uri>https://standards.ieee.org/about/sasb/patcom/patents.html</uri>. Letters of Assurance may indicate whether the Submitter is willing or unwilling to grant licenses under patent rights without compensation or under reasonable rates, with reasonable terms and conditions that are demonstrably free of any unfair discrimination to applicants desiring to obtain such licenses.</p>
+<p>Essential Patent Claims may exist for which a Letter of Assurance has not been received. The IEEE is not responsible for identifying Essential Patent Claims for which a license may be required, for conducting inquiries into the legal validity or scope of Patents Claims, or determining whether any licensing terms or conditions provided in connection with submission of a Letter of Assurance, if any, or in any licensing agreements are reasonable or non-discriminatory. Users of this standard are expressly advised that determination of the validity of any patent rights, and the risk of infringement of such rights, is entirely their own responsibility. Further information may be obtained from the IEEE Standards Association.</p>
+</sec>
+<sec>
+<title>IMPORTANT NOTICE</title>
+<p>IEEE Standards do not guarantee or ensure safety, security, health, or environmental protection, or ensure against interference with or from other devices or networks. IEEE Standards development activities consider research and information presented to the standards development group in developing any safety recommendations. Other information about safety practices, changes in technology or technology implementation, or impact by peripheral systems also may be pertinent to safety considerations during implementation of the standard. Implementers and users of IEEE Standards documents are responsible for determining and complying with all appropriate safety, security, environmental, health, and interference protection practices and all applicable laws and regulations.</p>
+</sec>
+</sec>
+</notes>
+<sec sec-type="participants1">
+<title>Participants</title>
+<participants-sec>
+<p>At the time this IEEE standard was completed, the Shared Machine Learning Working Group had the following membership:</p>
+<officers>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib1"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib2"></xref></p></list-item></list>
+</officers>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib3"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib4"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib5"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib6"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib7"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib8"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib9"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib10"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib11"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib12"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib13"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib14"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib15"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib16"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib17"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib18"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib19"></xref></p></list-item></list>
+</participants-sec>
+<participants-sec>
+<p>The Working Group gratefully acknowledges the contributions of the following participants. Without their assistance and dedication, this standard would not have been completed.</p>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib20"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib21"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib22"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib23"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib24"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib25"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib26"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib27"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib28"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib29"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib30"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib31"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib32"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib33"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib34"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib35"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib36"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib37"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib38"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib39"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib40"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib41"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib42"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib43"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib44"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib45"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib46"></xref></p></list-item></list>
+</participants-sec>
+<participants-sec>
+<p>The following members of the entity Standards Association balloting group voted on this standard. Balloters may have voted for approval, disapproval, or abstention.</p>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib47"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib48"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib49"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib50"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib51"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib52"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib53"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib54"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib55"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib56"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib57"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib58"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib59"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib60"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib61"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib62"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib63"></xref></p></list-item></list>
+</participants-sec>
+<participants-sec>
+<p>When the IEEE SA Standards Board approved this standard on 16 June 2021, it had the following membership:</p>
+<officers>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib64"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib65"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib66"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib67"></xref></p></list-item></list>
+</officers>
+<list list-type="simple">
+<list-item><p><xref ref-type="contrib" rid="contrib68"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib69"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib70"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib71"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib72"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib73"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib74"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib75"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib76"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib77"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib78"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib79"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib80"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib81"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib82"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib83"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib84"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib85"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib86"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib87"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib88"></xref></p></list-item>
+<list-item><p><xref ref-type="contrib" rid="contrib89"></xref></p></list-item></list>
+</participants-sec>
+</sec>
+<sec id="front-intro1">
+<title>Introduction</title>
+<boxed-text><p>This introduction is not part of <mixed-citation publication-type="standard"><std><std-organization>IEEE</std-organization>&#x00A0;<pub-id pub-id-type="std-designation">Std&#x00A0;2830-2021</pub-id></std></mixed-citation>, IEEE Standard for Technical Framework and Requirements of Trusted Execution Environment based Shared Machine Learning.</p></boxed-text>
+<p>The ability to share and analyze large, multi-source data has become increasingly important. However, problems arise with illegal data trade, data leakage, and data abuse, which have caused governments and the public to pay more attention to data privacy protection. This is reflected in the European Union&#x2019;s General Data Protection Regulation (GDPR) and similar laws, in the work of numerous public, private, and non-governmental organizations devoted to privacy and security, and in the IEEE's work on ethically aligned design of AI. There is therefore an urgent need for machine learning architectures, for multiple participants collaboration authorization, and data sharing that can operate efficiently and effectively with large scale data to produce machine learning models. shared machine learning (SML) can meet this need as long as proper precautions are used. The proposed standard will define these architectures and provide requirements that support the necessary precautions.</p>
+</sec>
+</front>
+<body>
+<sec id="sec1">
+<label>1.</label><title>Overview</title>
+<sec id="sec1.1">
+<label>1.1</label><title>Scope</title>
+<p>This standard defines a framework and architectures for machine learning in which a model is trained using encrypted data that has been aggregated from multiple sources and is processed by a third party trusted execution environment (TEE). A distinctive feature of this technique is the essential use of a third-party TEE for computations. The standard specifies functional components, workflows, security requirements, technical requirements, and protocols.</p>
+</sec>
+<sec id="sec1.2">
+<label>1.2</label><title>Purpose</title>
+<p>There are many use cases in industries ranging from finance to healthcare to education where practitioners wish to apply machine learning to data sets that are aggregated from sources that cannot or should not be combined due to regulatory, competitive, or ethical considerations. Two fundamentally different approaches exist for addressing this: federated machine learning and shared machine learning (SML). In federated machine learning, models are constructed by training local models on local data samples and exchanging intermediate parameters (e.g., the weights generated for a neural network or bases for a vector space that defines an embedding) among multiple parties to generate a global model shared by the participants. In trusted execution environment (TEE) based SML, the data are shared but are encrypted and given to a trusted third party to construct a model that is then shared. This standard will provide a verifiable basis for trust and security.</p>
+</sec>
+<sec id="sec1.3">
+<label>1.3</label><title>Word usage</title>
+<p>The word <italic>shall</italic> indicates mandatory requirements strictly to be followed in order to conform to the standard and from which no deviation is permitted (<italic>shall</italic> equals <italic>is required to</italic>).<xref ref-type="fn" rid="fn1"><sup>1</sup></xref><fn id="fn1">
+<label><sup>1</sup></label><p> The use of the word <italic>must</italic> is deprecated and cannot be used when stating mandatory requirements; <italic>must</italic> is used only to describe unavoidable situations.</p></fn><sup>,</sup><xref ref-type="fn" rid="fn2"><sup>2</sup></xref><fn id="fn2">
+<label><sup>2</sup></label><p> The use of <italic>will</italic> is deprecated and cannot be used when stating mandatory requirements; <italic>will</italic> is only used in statements of fact.</p></fn></p>
+<p>The word <italic>should</italic> indicates that among several possibilities one is recommended as particularly suitable, without mentioning or excluding others; or that a certain course of action is preferred but not necessarily required (<italic>should</italic> equals <italic>is recommended that</italic>).</p>
+<p>The word <italic>may</italic> is used to indicate a course of action permissible within the limits of the standard (<italic>may</italic> equals <italic>is permitted to</italic>).</p>
+<p>The word <italic>can</italic> is used for statements of possibility and capability, whether material, physical, or causal (<italic>can</italic> equals <italic>is able to</italic>).</p>
+</sec>
+</sec>
+<sec id="sec2">
+<label>2.</label><title>Normative references</title>
+<p>The following referenced documents are indispensable for the application of this document (i.e., they must be understood and used, so each referenced document is cited in text and its relationship to this document is explained). For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments or corrigenda) applies.</p>
+<p>There are no normative references in this standard.</p>
+</sec>
+<sec id="sec3">
+<label>3.</label><title>Definitions, acronyms, and abbreviations</title>
+<sec id="sec3.1">
+<label>3.1</label><title>Definitions</title>
+<p>For the purposes of this document, the following terms and definitions apply. The <italic>IEEE Standards Dictionary Online</italic> should be consulted for terms not defined in this clause.<xref ref-type="fn" rid="fn3"><sup>3</sup></xref><fn id="fn3">
+<label><sup>3</sup></label><p><italic>IEEE Standards Dictionary Online</italic> is available at: <uri>http://dictionary.ieee.org</uri>. An IEEE Account is required for access to the dictionary, and one can be created at no charge on the dictionary sign-in page.</p></fn></p>
+<std-def-list>
+<std-def-list-item>
+<term>enclave</term><x>: </x><def><p>A private memory area which is defined by user code through a set of secure CPU&#x00A0;instructions. The contents are protected and unable to be either read or saved by any process outside the enclave itself, including processes running at higher privilege levels.</p></def></std-def-list-item>
+<std-def-list-item>
+<term>remote attestation</term><x>: </x><def><p>A method by which a host (client) authenticates its hardware and software configuration to a&#x00A0;remote&#x00A0;host (server). The goal to enable a&#x00A0;remote&#x00A0;system (challenger) to determine the level of trust in the integrity of platform of another system.</p></def></std-def-list-item>
+<std-def-list-item>
+<term>shared machine learning (SML)</term><x>: </x><def><p>A machine learning method in which the platform executing the machine learning can aggregate data from multiple parties and protect the privacy of each party when multiple parties contribute data and when the parties and the platform do not trust each other.</p></def></std-def-list-item>
+<std-def-list-item>
+<term>trusted execution environment (TEE)</term><x>: </x><def><p>A secure area within a processor that runs in parallel with the operating system in an isolated environment and that ensures that the code and data running in it are protected with respect to privacy and integrity.</p></def></std-def-list-item>
+</std-def-list>
+</sec>
+<sec id="sec3.2">
+<label>3.2</label><title>Acronyms and abbreviations</title>
+<def-list>
+<def-item><term>API</term><def><p>application programming interface</p></def></def-item>
+<def-item><term>SDK</term><def><p>software development kit</p></def></def-item>
+<def-item><term>SML</term><def><p>shared machine learning</p></def></def-item>
+<def-item><term>SMS</term><def><p>short message service</p></def></def-item>
+<def-item><term>TEE</term><def><p>trusted execution environment</p></def></def-item>
+</def-list>
+</sec>
+</sec>
+<sec id="sec4">
+<label>4.</label><title>General overview</title>
+<p>Trusted execution environment (TEE)-based shared machine learning (SML) enables multiple participants to controllably share their data with the TEE, to train one SML model in order to make the best use of the data for multiple participants, and at the same time to protect data privacy.</p>
+<p>Since TEE-based SML uses decrypted data and performs computations by a single trusted environment, it can support all types of machine learning algorithms. It can also support cluster deployment and centralized computing in order to achieve large-scale data computing and high computing efficiency.</p>
+</sec>
+<sec id="sec5">
+<label>5.</label><title>Technical framework</title>
+<sec id="sec5.1">
+<label>5.1</label><title>Architecture framework</title>
+<p>In the TEE-based SML system, local data from multiple participants is encrypted and transmitted to the TEE to perform computation during the model training procedure. Since the data in each party is encrypted, the data cannot be viewed by the platform or other participants. When multiple participants or others have authorization to access to the model, they can get access to it by using application programming interfaces (APIs) to input information to get outputs that are generated by the SML system from data provided by multiple parties. One instance is illustrated in <xref ref-type="app" rid="annex-A">Annex&#x00A0;A</xref>.</p>
+<p>Before providing data, data providers verify the correctness and validity of the software running in the TEE through remote attestation. After that, the encryption mechanism is negotiated between participants and the TEE. Then, participants encrypt data using a negotiated encryption mechanism and send the ciphertext to the TEE. The encryption mechanism will include the cryptography protocols and primitives used for further interactions.</p>
+<p>To protect the computed model, the model should be encrypted after the whole computation is completed.</p>
+<p>The architecture framework is described in the <xref ref-type="fig" rid="fig1">Figure&#x00A0;1</xref>.</p>
+<fig id="fig1" position="float"><label>Figure 1&#x2014;</label><caption><p>TEE-based SML Architecture framework</p></caption>
+<graphic xlink:href="2830-2021_fig1.tif"></graphic>
+</fig>
+<p>The technical framework of TEE-based SML is mainly composed of a computation platform and multiple data providers. The computation platform is composed of authentication modules, decryption modules, an encryption module, and a shared learning module. Each data provider consists of a process and encryption module, an authentication module, and data.</p>
+<p>The data of each data provider is processed and encrypted using the encryption key obtained from the authentication module. The encrypted data is uploaded to the TEE of the computation platform. The decryption module of the computation platform decrypts the encrypted data by the decryption key, and then sends the decrypted data to the shared learning module. The shared learning module performs the SML operation on the decrypted data from multiple data providers.</p>
+</sec>
+<sec id="sec5.2">
+<label>5.2</label><title>Functional components of a TEE-based SML system</title>
+<sec id="sec5.2.1">
+<label>5.2.1</label><title>Computation platform</title>
+<p>The computation platform is mainly composed the following, all of which exist in a TEE:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p><italic>Authentication module:</italic> the authentication module of the computation platform is responsible for negotiating the encryption mechanism with each data provider and for providing the decryption key to the decryption module. The decryption key is used for decrypting the encrypted data uploaded by the data provider to the platform. The authentication module of the computation platform is responsible for signing the software code running in the TEE and supporting the data provider to check the software code.</p></list-item>
+<list-item><label>&#x2014;</label><p><italic>Decryption module:</italic> the decryption module of the computation platform is responsible for using the decryption key to decrypt the encrypted data uploaded by the data provider. The decryption key can be a private key or a symmetric key.</p></list-item>
+<list-item><label>&#x2014;</label><p><italic>Shared learning module:</italic> the shared learning module is responsible for computations during model training based on the decrypted data from multiple data providers for outputting a shared model. The computational functions include pre-processing, relationship analysis, model training, model assessment, model prediction, etc.</p></list-item>
+<list-item><label>&#x2014;</label><p><italic>Encryption module:</italic> the encryption module is responsible for encrypting the computed model after the whole computation is completed.</p></list-item></list>
+</sec>
+<sec id="sec5.2.2">
+<label>5.2.2</label><title>Data provider</title>
+<p>The data provider is mainly composed of the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p><italic>Data:</italic> the data provided by the data provider can be processed, encrypted, and uploaded to the computation platform. The encrypted data can be encrypted raw data, computing factors or any other data needed to be protected transmitting among participants and platform.</p></list-item>
+<list-item><label>&#x2014;</label><p><italic>Process and encryption module:</italic> this module is used to process and encrypt the data based on the encryption mechanism negotiated with the computation platform, and then upload the encrypted data to the computation platform.</p></list-item>
+<list-item><label>&#x2014;</label><p><italic>Authentication module:</italic> the authentication module of the data provider is used to realize remote authentication of the data provider and the computation platform, including negotiating the encryption mechanism with the computation platform, and checking the code signature.</p></list-item></list>
+</sec>
+</sec>
+<sec id="sec5.3">
+<label>5.3</label><title>Processing procedure</title>
+<p>In TEE-based SML, the modeler initializes computational tasks, and the modeler can either be an authorized data provider or an authorized third-party participant who has no data but with the modeling capability. Then the computation platform creates a TEE. The local data provided by each data provider can be processed, encrypted, and uploaded to the computation platform. The platform decrypts the received encrypted data sent by each data provider in TEE and performs model training based on the decrypted data to obtain a shared model. The data processing, encryption, decryption, and training steps can be repeated multiple times. Finally, the TEE is destroyed to protect data security and privacy.</p>
+<p>The processing procedures are described in <xref ref-type="fig" rid="fig2">Figure&#x00A0;2</xref>.</p>
+<fig id="fig2" position="float"><label>Figure 2&#x2014;</label><caption><p>Processing procedure</p></caption>
+<graphic xlink:href="2830-2021_fig2.tif"></graphic>
+</fig>
+<p>The technical process of an SML system is as follows:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>Step 1: Data providers download SML tools from the computation platform and deploy the SML tools</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 2: Data providers perform the data preparation, for example, data formatting, sample alignment</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 3: The computation platform creates a TEE</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 4: Modeler initializes computation tasks on the computation platform, including the model to be trained, and the algorithm</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 5: The computation platform delivers computation tasks to each data providers, coordinates the data processing, encryption and computation</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 6: Each data provider processes and encrypts the local data</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 7: Each data provider uploads the encrypted data to the computation platform, the encrypted data can be encrypted raw data, computation factors, or any other data needed to be protected transmitting among participants and platform</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 8: The computation platform decrypts the encrypted data in the TEE</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 9: The computation platform performs the data alignment and computation who as decrypted data in a TEE to obtain a computation result</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 10: Optionally, the computation platform delivers the computation result to modeler or data providers according to the negotiated requirements</p></list-item>
+<list-item><label>&#x2014;</label><p>Step 11: The computation platform destroys the TEE and the data in it</p></list-item></list>
+<p>In deployments, the orders and details of each procedure can be different. For example, the modeler can initiate the computation in the first step. The data providers can upload encrypted data to the computation platform repeatedly. The modeling data or trained model can also be sealed up and stored outside the computation platform in order to be reused later.</p>
+</sec>
+</sec>
+<sec id="sec6">
+<label>6.</label><title>Technical requirements for shared machine learning system</title>
+<sec id="sec6.1">
+<label>6.1</label><title>Basic technical requirements</title>
+<sec id="sec6.1.1">
+<label>6.1.1</label><title>Data management requirements</title>
+<p>The technical requirements of data management for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall support management functions for shared data, including data acquisition, data collection, data processing, data transmission, data exploration, data storage, data sealing, etc.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support sample alignment and feature alignment for shared data.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support TEE technology and remote attestation technology.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support consistency verification of samples and features on shared data.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support label redefinition with shared data.</p></list-item></list>
+</sec>
+<sec id="sec6.1.2">
+<label>6.1.2</label><title>Algorithm management requirements</title>
+<p>The technical requirements of algorithm management for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall support model training.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support a function that calculates model evaluation metrics and may support a model evaluation metrics visualization function. Model evaluation metrics include area under curve (AUC), Kolmogorov-Smirnov (KS), precision, recall, etc.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support classical algorithms for machine learning, including linear regression, logistic regression, tree models, etc.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support a variety of ways (e.g., cross-validation, up sampling, down sampling, weight of evidence) to improve the accuracy and efficiency of the trained model.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support feature binning, a feature analysis function, and a feature selection function.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support data set based horizontal segmentation and characteristic-based vertical segmentation.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support manual parameter tunning or automatic parameter tunning to optimize model.</p></list-item></list>
+</sec>
+<sec id="sec6.1.3">
+<label>6.1.3</label><title>Computing management requirements</title>
+<p>The technical requirements of computing management for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall provide computing ability to run modeling tasks.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall provide the availability of the model. No matter what sample data is input, the model can return a result for the system to do decision-making.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support machine learning model training optimization, including indicator definition evaluation, algorithm strategy selection, data set partition, data set equalization, noise processing, parameter tuning, etc., to improve model performance and generalization ability.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support model performance comparison between SML model and respective machine learning model of both parties.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support various model inputs and outputs.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support model prediction function after the shared model has been trained successfully.</p></list-item></list>
+</sec>
+</sec>
+<sec id="sec6.2">
+<label>6.2</label><title>Scalability requirements</title>
+<p>The scalability requirements for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall be able to add new functional components according to business needs.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support TEE clustering technologies such as remote two-way authentication, trusted key synchronization, etc.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support the expansion of a single-machine trusted environment into a trusted cluster, and enable the service to increase or decrease the capacity dynamically.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may provide a kind of standard an API for users to add customized machine learning algorithms.</p></list-item></list>
+</sec>
+<sec id="sec6.3">
+<label>6.3</label><title>Reliability requirements</title>
+<p>The reliability requirements for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall enforce data usage agreements that data can only be used in accordance with prior agreements.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support data synchronization and persistence among trusted environments within a trusted cluster in order to enable trusted clusters to support trusted computing and trusted storage.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support clustering of training and support cross-machine-room disaster recovery, so that the service has failover and disaster tolerance capabilities to improve system availability.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support the ability to perform automatic disaster recovery after a failure, such as server failure, hard disk failure, network failure, shutdown, restart, etc., including data backup and recovery.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support operating environment monitoring and provide early warning for various failures.</p></list-item></list>
+</sec>
+<sec id="sec6.4">
+<label>6.4</label><title>Compatibility requirements</title>
+<p>The compatibility requirements for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall support heterogeneous hardware platforms and different operating systems.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support various auxiliary operators required for model training, including data analysis, private set intersection (PSI) and other data preprocessing operations.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may be compatible with common machine learning frameworks.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support users to add customized model optimization objectives, including evaluation metrics, loss function definitions.</p></list-item></list>
+</sec>
+<sec id="sec6.5">
+<label>6.5</label><title>Performance requirements</title>
+<p>The performance requirements for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall be designed in decentralized form to improve system performance.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall guarantee that the performance overhead of SML to normal machine learning is in proportion to the size of data set and complexity of algorithm.</p></list-item>
+<list-item><label>&#x2014;</label><p>The accuracy of SML should be comparable to traditional machine learning.</p></list-item></list>
+</sec>
+<sec id="sec6.6">
+<label>6.6</label><title>Usability requirements</title>
+<p>The usability requirements for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall support a complete set of APIs through which parties can initiate various training tasks directly.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support to reduce the access costs of multiple data providers by the built-in software development kit (SDK) of the service provider.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support the dynamic upgrade mechanism based on heartbeat-based Enclave (private memory area with high-level access rights in the trusted environment).</p></list-item>
+<list-item><label>&#x2014;</label><p>It may enable users to have less participation in Enclave upgrade process to make the process more transparent to users to enhance the user experience.</p></list-item></list>
+</sec>
+</sec>
+<sec id="sec7">
+<label>7.</label><title>Security requirements for sharing machine learning system</title>
+<sec id="sec7.1">
+<label>7.1</label><title>Authentication requirements</title>
+<p>The authentication requirements for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall support identity authentication for the user who access SML system.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support remote attestation, and enable users to remotely confirm that the code running in the trusted environment owned by a trusted privileged party is in line with expectations.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support two/multiple factor authentication (for example, combining password authentication with mailbox verification or short message service (SMS) verification, etc.) for the same user to achieve different privilege processing or different privileged user identity authentication.</p></list-item></list>
+</sec>
+<sec id="sec7.2">
+<label>7.2</label><title>Access control requirements</title>
+<p>The access control requirements for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall support authoritative authentication of data operations for users who access the SML system.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall require the user to re-authenticate or reactivate the session periodically.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support fine-grained SML system access control for different kinds of users.</p></list-item>
+<list-item><label>&#x2014;</label><p>Based on TEE and remote authentication technology, it may support a data authentication built on a TEE and remote authentication environment so that the platform will not be able to see and tamper with data from data providers.</p></list-item>
+<list-item><label>&#x2014;</label><p>It may support zero-knowledge end-to-end encryption.</p></list-item></list>
+</sec>
+<sec id="sec7.3">
+<label>7.3</label><title>Security Auditing requirements</title>
+<p>The security auditing requirements for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall support functions of logging and log auditing the data operations when users access SML system.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support to store operation log when users access the system.</p></list-item></list>
+</sec>
+<sec id="sec7.4">
+<label>7.4</label><title>Data security requirements</title>
+<p>The data security requirements for TEE-based SML system include the following:</p>
+<list list-type="bullet">
+<list-item><label>&#x2014;</label><p>It shall support encrypted transmission and storage of sensitive data (such as personal information, commercial data, etc.).</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support the transmission of computation factors only among specific authorized nodes.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support a variety of data encryption methods so that data will not be leaked to other data providers, coordinators or users.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support secure transmission protocols or secure transmission channels to improve the security and reliability of data transmission and reduce attack.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support multiple data destruction functions, support the destruction of TEEs.</p></list-item>
+<list-item><label>&#x2014;</label><p>It shall support hardware encryption, trusted computing clustering technology, primary key security technology, etc., so that data cannot be snooped by the platform or other data providers.</p></list-item></list>
+</sec>
+</sec>
+</body>
+<back>
+<app-group>
+<app id="annex-A" normative="no"><label>Annex&#x00A0;A</label><annex-type>(informative)</annex-type><title>TEE-based shared machine learning application scenarios</title>
+<sec id="secA.1">
+<label>A.1</label><title>Intelligent credit and risk control</title>
+<p>Shared machine learning can be used for the intelligent credit scenario in financial field, where the encrypted users&#x2019; credit data from different parties are gathered to train a shared risk control model by a trusted third party. Therefore, data providers such as banks, financial institutions, and other related parties can use the shared model to check the credit qualification of individuals to determine the credit amount. The shared learning technology promotes the intelligent checking process and assists to reduce online human credit checking cost. Also, SML in this scenario can support user-side authorization and privacy data protection to realize better risk control (See <xref ref-type="fig" rid="figA.1">Figure&#x00A0;A.1</xref>).</p>
+<fig id="figA.1" position="float"><label>Figure A.1&#x2014;</label><caption><p>Intelligent risk control by TEE-based SML</p></caption>
+<graphic xlink:href="2830-2021_figA.1.tif"></graphic>
+</fig>
+</sec>
+<sec id="secA.2">
+<label>A.2</label><title>Intelligent Marketing</title>
+<p>Shared machine learning can provide a precise users&#x2019; equity strategy and a secure sharing environment that improves risk identification. For example, in car insurance scenario, SML can significantly improve the differentiated equity of car insurance. It can assist insurance companies to develop better sale strategies before users&#x2019; purchasing insurance under the conditions of users&#x2019; authorization. Through the car owners&#x2019; information, users with different risk levels can be subdivided. And accurate image and risk analysis can be performed to realize the precise users&#x2019; equity strategy.</p>
+</sec>
+<sec id="secA.3">
+<label>A.3</label><title>Identifying telecom frauds across networks</title>
+<p>It is valuable and important to identify and reduce telecom frauds in time and automatically. Usually, deceivers and being-deceived people may be in same or different communication networks when they are in communication. Therefore, to train modules for identifying telecom frauds across networks needs the close cooperation between multiple network operators, but based on local laws and regulations, the data of the communication networks usually are protected, separated, and not allowed to be exchanged directly.</p>
+<p>The SML training mode can help overcome the challenge of data access restrictions of the multiple networks. In this training mode, the communication networks keep their raw data and just upload and share necessary desensitized information (such as data labels and index, not the data itself) to the model controlling platform (See <xref ref-type="fig" rid="figA.2">Figure&#x00A0;A.2</xref>). Without loss of generality, the model controlling platform can use the desensitized information to arrange the module training tasks to the local training platforms in the communication networks respectively. The module training tasks are performed by the module training executors in the local training platforms with the local raw data. In the training progresses, the local training platform can exchange and synchronize the parameters of the being-trained modules with that in model controlling platform.</p>
+<p>The trained modules for identifying telecom frauds can be deployed and performed in multiple communication networks respectively.</p>
+<p>In this case, the network operators can use SML mechanisms and relevant systems to train and perform modules for identifying telecom frauds, and without directly sharing their raw data.</p>
+<fig id="figA.2" position="float"><label>Figure A.2&#x2014;</label><caption><p>Identifying telecom frauds across networks by TEE-based SML</p></caption>
+<graphic xlink:href="2830-2021_figA.2.tif"></graphic>
+</fig>
+</sec>
+</app>
+</app-group></back>
+</standards-document>
